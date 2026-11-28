@@ -1,6 +1,6 @@
 ---
 name: eli5
-description: "Explain a topic to someone who knows nothing about it, as one HTML page built from large visuals and very few words. Use only when the user names eli5 explicitly (as eli5 or /eli5, in any language). Do not use it for other requests to explain, simplify, summarise or break something down, even when they ask for an explanation "like I'm five" without naming eli5; answer those in the conversation."
+description: "Explain a topic to someone who knows nothing about it, as one HTML page built from large visuals and very few words. Use only when the user names eli5 explicitly (as eli5 or /eli5, in any language). Do not use it for other requests to explain, simplify, summarise or break something down, even when they ask for an explanation like I'm five without naming eli5; answer those in the conversation."
 compatibility: "An environment that can create an HTML artifact, or write an HTML file the user opens in a browser."
 ---
 

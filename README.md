@@ -33,6 +33,20 @@ The skills use your project's own instructions when they differ from the default
 - **Claude Code**: a release with plugin support, and `git` to add a GitHub-hosted marketplace.
 - **`arch-diagram`**: code execution, Python 3.6+, and the draw.io desktop app or CLI for the render check (on headless Linux also `xvfb`). The skill asks before installing draw.io.
 
+## Evals
+
+`skill-authoring` carries an eval suite for `skill-rules` in `plugins/skill-authoring/evals/`. It runs with `claude plugin eval`, a command built into Claude Code:
+
+```bash
+claude plugin eval plugins/skill-authoring --model <model> --allow-tools Write --no-publish
+```
+
+- Each case runs once with the plugin and once without it, so the report shows what the skill changes.
+- `--allow-tools Write` is needed by the case that writes a skill file.
+- Results depend on the model. Name the model with `--model` and keep it with the results: as of Claude Code 2.1.332 the result files do not record it.
+- `--no-publish` keeps the HTML report on your machine. Results go to `plugins/skill-authoring/evals/results/`, which is not committed.
+- Every run calls the model and counts against your usage.
+
 ## Updates
 
 Each plugin has its own version; a new release of one plugin does not touch the other.
